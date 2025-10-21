@@ -1,0 +1,2 @@
+# codemagic.yaml
+workflows:   default-workflow:     name: Flutter Android Build     max_build_duration: 60     environment:       flutter: stable     scripts:       - flutter pub get       - flutter build apk --release     artifacts:       - build/app/outputs/flutter-apk/app-release.apk
